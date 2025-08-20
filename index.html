@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+    }
+
+    header, footer {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      background: #ddd;
+    }
+
+    header h1, footer h1 {
+      margin-right: 20px;
+    }
+
+    header p, footer p {
+      margin: 0 10px;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .portfolio {
+      display: flex;
+      gap: 20px;
+    }
+
+    .portfolio-item {
+      border: 1px solid #000;
+      padding: 10px;
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>WebStudio</h1>
+    <p>Studio</p>
+    <p>Portfolio</p>
+    <p>Contacts</p>
+    <p>info@gmail.com</p>
+    <p>09999999</p>
+  </header>
+
+  <main>
+    <div class="buttons">
+      <button>All</button>
+      <button>Websites</button>
+      <button>Apps</button>
+      <button>Design</button>
+      <button>Marketing</button>
+    </div>
+
+    <div class="portfolio">
+      <div class="portfolio-item">
+        <h2>TehnoKrak</h2>
+        <p>Website</p>
+      </div>
+      <div class="portfolio-item">
+        <h2>Poster New Orleans</h2>
+        <p>Design</p>
+      </div>
+      <div class="portfolio-item">
+        <h2>Restaurant Seafood</h2>
+        <p>App</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <h1>WebStudio</h1>
+    <p>Kiev</p>
+    <p>info@gmail.com</p>
+    <p>099999999</p>
+  </footer>
+
+</body>
+</html>
